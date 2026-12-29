@@ -1,0 +1,15 @@
+{
+  "name": "ales-epik-education",
+  "private": true,
+  "type": "module",
+  "workspaces": [
+    "Geography"
+  ],
+  "scripts": {
+    "build": "npm run build --workspace=my-standard-proxy",
+    "start": "node Geography/server.js"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
